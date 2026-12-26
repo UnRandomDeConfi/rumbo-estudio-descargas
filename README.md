@@ -192,7 +192,7 @@ Las islas, los personajes, los dibujos de esta página y la canción «Un día e
 
 <h2><img src="img/letrero-repositorios.svg" width="194" alt="Repositorios"></h2>
 
-<p align="center"><a href="https://github.com/UnRandomDeConfi/rumbo-estudio-descargas"><picture><source media="(max-width: 600px)" srcset="img/repo-descargas-movil.svg"><img src="img/repo-descargas.svg" width="846" alt="rumbo-estudio-descargas. Los instaladores de cada versión y esta página."></picture></a></p>
+<p align="center"><a href="https://github.com/UnRandomDeConfi/rumbo-estudio"><picture><source media="(max-width: 600px)" srcset="img/repo-descargas-movil.svg"><img src="img/repo-descargas.svg" width="846" alt="rumbo-estudio. Los instaladores de cada versión y esta página."></picture></a></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/pie-noche.webp"><img src="img/pie-dia.webp" width="846" alt="El mar de Rumbo Estudio, con las islas de la biblioteca, el café y la música."></picture></p>
 

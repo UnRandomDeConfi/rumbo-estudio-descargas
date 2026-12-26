@@ -8,8 +8,8 @@
 </h1>
 
 <p align="center">
-<a href="galeria/1-islas.md"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="img/carrusel-movil-quieto.svg"><source media="(prefers-reduced-motion: reduce)" srcset="img/carrusel-quieto.svg"><source media="(max-width: 600px)" srcset="img/carrusel-movil.svg"><img src="img/carrusel.svg" width="564" alt="Ocho escenas que van pasando, con sus miniaturas debajo: el mar de islas, un viaje de Madrid a Reikiavik, una tarea que se tacha en el café de Nela, tu isla que crece, la semana en el Calendario, la estantería de asignaturas, el tocadiscos y dos islas de noche y con nieve."></picture></a>
-<a href="https://github.com/UnRandomDeConfi"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="img/ficha-noche-movil.svg"><source media="(prefers-color-scheme: dark)" srcset="img/ficha-noche.svg"><source media="(max-width: 600px)" srcset="img/ficha-movil.svg"><img src="img/ficha.svg" width="274" alt="La ficha. Cada rato de estudio es un viaje, con tu calendario, tus tareas y una isla que crece contigo. Estado: versión de prueba. Lanzamiento: pronto. Autor: UnRandomDeConfi. Sistema: Windows 11. Idioma: español. Precio: gratis."></picture></a>
+<a href="galeria/1-islas.md"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="img/carrusel-movil-quieto.svg"><source media="(prefers-reduced-motion: reduce)" srcset="img/carrusel-quieto.svg"><source media="(max-width: 600px)" srcset="img/carrusel-movil.svg"><img src="img/carrusel.svg" width="544" alt="Ocho escenas que van pasando, con sus miniaturas debajo: el mar de islas, un viaje de Madrid a Reikiavik, una tarea que se tacha en el café de Nela, tu isla que crece, la semana en el Calendario, la estantería de asignaturas, el tocadiscos y dos islas de noche y con nieve."></picture></a>
+<a href="https://github.com/UnRandomDeConfi"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="img/ficha-noche-movil.svg"><source media="(prefers-color-scheme: dark)" srcset="img/ficha-noche.svg"><source media="(max-width: 600px)" srcset="img/ficha-movil.svg"><img src="img/ficha.svg" width="264" alt="La ficha. Cada rato de estudio es un viaje, con tu calendario, tus tareas y una isla que crece contigo. Estado: versión de prueba. Lanzamiento: pronto. Autor: UnRandomDeConfi. Sistema: Windows 11. Idioma: español. Precio: gratis."></picture></a>
 </p>
 
 <p align="center"><b>Pásalas a tu ritmo:</b> <a href="galeria/1-islas.md">Islas</a> · <a href="galeria/2-viaje.md">Viaje</a> · <a href="galeria/3-cafe.md">Café</a> · <a href="galeria/4-isla.md">Tu isla</a> · <a href="galeria/5-calendario.md">Calendario</a> · <a href="galeria/6-asignaturas.md">Asignaturas</a> · <a href="galeria/7-musica.md">Música</a> · <a href="galeria/8-noche.md">De noche</a></p>
@@ -21,12 +21,12 @@
 Elige un destino y estudia mientras tu avión, tren o barco cruza el mapa. Cuando llegas, ese rato queda apuntado y tu isla crece un poco más.
 
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="img/carta-viajes-movil.svg"><img src="img/carta-viajes.svg" width="418" alt="Viajes. Elige destino y estudia mientras tu avión, tren o barco cruza el mapa."></picture>
-<picture><source media="(max-width: 600px)" srcset="img/carta-calendario-movil.svg"><img src="img/carta-calendario.svg" width="418" alt="Calendario. Tus clases, tus ratos de estudio y tus exámenes, cada asignatura de un color."></picture>
-<picture><source media="(max-width: 600px)" srcset="img/carta-tareas-movil.svg"><img src="img/carta-tareas.svg" width="418" alt="Tareas. Tacha lo pendiente en el café de Nela. Muchas dan Millas para la Tienda."></picture>
-<picture><source media="(max-width: 600px)" srcset="img/carta-asignaturas-movil.svg"><img src="img/carta-asignaturas.svg" width="418" alt="Asignaturas. Cada una es un libro, con sus temas, sus notas y sus tarjetas de repaso."></picture>
-<picture><source media="(max-width: 600px)" srcset="img/carta-tuisla-movil.svg"><img src="img/carta-tuisla.svg" width="418" alt="Tu isla. Empieza con una tienda de rayas y crece con tus horas de estudio."></picture>
-<picture><source media="(max-width: 600px)" srcset="img/carta-musica-movil.svg"><img src="img/carta-musica.svg" width="418" alt="Música. Listas tranquilas para la mañana, la tarde, la noche y los ratos de estudio."></picture>
+<picture><source media="(max-width: 600px)" srcset="img/carta-viajes-movil.svg"><img src="img/carta-viajes.svg" width="408" alt="Viajes. Elige destino y estudia mientras tu avión, tren o barco cruza el mapa."></picture>
+<picture><source media="(max-width: 600px)" srcset="img/carta-calendario-movil.svg"><img src="img/carta-calendario.svg" width="408" alt="Calendario. Tus clases, tus ratos de estudio y tus exámenes, cada asignatura de un color."></picture>
+<picture><source media="(max-width: 600px)" srcset="img/carta-tareas-movil.svg"><img src="img/carta-tareas.svg" width="408" alt="Tareas. Tacha lo pendiente en el café de Nela. Muchas dan Millas para la Tienda."></picture>
+<picture><source media="(max-width: 600px)" srcset="img/carta-asignaturas-movil.svg"><img src="img/carta-asignaturas.svg" width="408" alt="Asignaturas. Cada una es un libro, con sus temas, sus notas y sus tarjetas de repaso."></picture>
+<picture><source media="(max-width: 600px)" srcset="img/carta-tuisla-movil.svg"><img src="img/carta-tuisla.svg" width="408" alt="Tu isla. Empieza con una tienda de rayas y crece con tus horas de estudio."></picture>
+<picture><source media="(max-width: 600px)" srcset="img/carta-musica-movil.svg"><img src="img/carta-musica.svg" width="408" alt="Música. Listas tranquilas para la mañana, la tarde, la noche y los ratos de estudio."></picture>
 </p>
 
 **Más adelante:** Amigos, para compartir tus viajes con quien tú quieras.
